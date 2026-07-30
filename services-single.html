@@ -1,0 +1,1302 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <meta name="theme-color" content="#bede2b" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+    <title>Services — Dzala</title>
+
+    <!-- FAVICONS -->
+    <link rel="icon" type="image/x-icon" href="./assets/images/favicon/favicon.ico" />
+    <link rel="icon" type="image/svg+xml" href="./assets/images/favicon/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/images/favicon/favicon-96x96.png" />
+    <link rel="apple-touch-icon" href="./assets/images/favicon/apple-touch-icon.png" />
+    <link rel="manifest" href="./assets/images/favicon/site.webmanifest" />
+
+  <script type="module" crossorigin src="./assets/js/vendor.min.js"></script>
+  <script type="module" crossorigin src="./assets/js/main.min2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/css/style.min.css">
+</head>
+<body>
+    <div class="wrapper" id="main">
+        <header class="header">
+            <div class="header__container">
+                <div class="header__topbar">
+                    <div class="header__topbar-inner">
+                        <a href="/" class="header__logo">
+                            <img src="./assets/images/logo.svg" alt="Dzala" />
+                        </a>
+        
+                        <div class="header__topbar-actions">
+                            <a href="tel:+10000000000" class="header__phone">
+                                <svg class="icon" aria-hidden="true">
+                                    <use href="./assets/images/sprite.svg#icon-phone"></use>
+                                </svg>
+                                <span>Номер телефону</span>
+                            </a>
+        
+                            <a href="#" class="header__social" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M7.8 2H16.2C19.4 2 22 4.6 22 7.8V16.2C22 17.7383 21.3889 19.2135 20.3012 20.3012C19.2135 21.3889 17.7383 22 16.2 22H7.8C4.6 22 2 19.4 2 16.2V7.8C2 6.26174 2.61107 4.78649 3.69878 3.69878C4.78649 2.61107 6.26174 2 7.8 2ZM7.6 4C6.64522 4 5.72955 4.37928 5.05442 5.05442C4.37928 5.72955 4 6.64522 4 7.6V16.4C4 18.39 5.61 20 7.6 20H16.4C17.3548 20 18.2705 19.6207 18.9456 18.9456C19.6207 18.2705 20 17.3548 20 16.4V7.6C20 5.61 18.39 4 16.4 4H7.6ZM17.25 5.5C17.5815 5.5 17.8995 5.6317 18.1339 5.86612C18.3683 6.10054 18.5 6.41848 18.5 6.75C18.5 7.08152 18.3683 7.39946 18.1339 7.63388C17.8995 7.8683 17.5815 8 17.25 8C16.9185 8 16.6005 7.8683 16.3661 7.63388C16.1317 7.39946 16 7.08152 16 6.75C16 6.41848 16.1317 6.10054 16.3661 5.86612C16.6005 5.6317 16.9185 5.5 17.25 5.5ZM12 7C13.3261 7 14.5979 7.52678 15.5355 8.46447C16.4732 9.40215 17 10.6739 17 12C17 13.3261 16.4732 14.5979 15.5355 15.5355C14.5979 16.4732 13.3261 17 12 17C10.6739 17 9.40215 16.4732 8.46447 15.5355C7.52678 14.5979 7 13.3261 7 12C7 10.6739 7.52678 9.40215 8.46447 8.46447C9.40215 7.52678 10.6739 7 12 7ZM12 9C11.2044 9 10.4413 9.31607 9.87868 9.87868C9.31607 10.4413 9 11.2044 9 12C9 12.7956 9.31607 13.5587 9.87868 14.1213C10.4413 14.6839 11.2044 15 12 15C12.7956 15 13.5587 14.6839 14.1213 14.1213C14.6839 13.5587 15 12.7956 15 12C15 11.2044 14.6839 10.4413 14.1213 9.87868C13.5587 9.31607 12.7956 9 12 9Z"
+                                        fill="black" />
+                                </svg>
+        
+                            </a>
+                            <button class="header__burger js-menu-trigger" type="button" aria-label="open menu">
+                                <span></span>
+                            </button>
+                        </div>
+                    </div>
+        
+                </div>
+        
+                <div class="header__navbar" data-anim="fade-down">
+                    <div class="header__menu">
+                        <nav class="header__nav">
+                            <ul>
+                                <li>
+                                    <a href="/">Home</a>
+                                </li>
+                                <li class="header__nav-item header__nav-item--has-child js-header-submenu">
+                                    <div class="header__nav-parent">
+                                        <a href="/services.html">Services</a>
+                                        <button class="header__submenu-toggle js-header-submenu-trigger" type="button"
+                                            aria-expanded="false" aria-label="Toggle Services submenu">
+                                            <svg class="icon header__nav-arrow" aria-hidden="true">
+                                                <use href="./assets/images/sprite.svg#icon-arrow-down"></use>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                    <div class="header__submenu js-header-submenu-body">
+                                        <ul class="header__submenu-list">
+                                            <li><a href="#">Roofing</a></li>
+                                            <li><a href="#">Remodeling</a></li>
+                                            <li><a href="#">New Construction</a></li>
+                                            <li><a href="#">Renovations</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li class="header__nav-item header__nav-item--has-child js-header-submenu">
+                                    <div class="header__nav-parent">
+                                        <a href="/areas.html">Areas</a>
+                                        <button class="header__submenu-toggle js-header-submenu-trigger" type="button"
+                                            aria-expanded="false" aria-label="Toggle Areas submenu">
+                                            <svg class="icon header__nav-arrow" aria-hidden="true">
+                                                <use href="./assets/images/sprite.svg#icon-arrow-down"></use>
+                                            </svg>
+                                        </button>
+                                    </div>
+                                    <div class="header__submenu js-header-submenu-body">
+                                        <ul class="header__submenu-list">
+                                            <li><a href="#">Downtown</a></li>
+                                            <li><a href="#">Uptown</a></li>
+                                            <li><a href="#">Suburbs</a></li>
+                                            <li><a href="#">Metro Area</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a href="/about.html">About</a>
+                                </li>
+                                <li>
+                                    <a href="/projects.html">Projects</a>
+                                </li>
+                                <li>
+                                    <a href="/contacts.html">Contact</a>
+                                </li>
+                            </ul>
+                        </nav>
+        
+                        <div class="header__actions">
+                            <a href="#" class="header__btn btn btn-gradient" data-popup-target="#contact-us">Get free
+                                estimate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+        <main class="page page--services-single">
+            <section class="hero">
+                <div class="hero__media">
+                    <img src="./assets/images/hero2.jpg" alt="Professional movers loading furniture" width="1920" height="1080" />
+                </div>
+                <div class="hero__container">
+                    <div class="hero__wrap">
+                        <div class="hero__content">
+                            <h1 class="hero__title" data-anim="fade-up" data-anim-delay="0.1">
+                                Kitchen Remodeling
+                            </h1>
+
+                            <p class="hero__text" data-anim="fade-up" data-anim-delay="0.2">Lorem ipsum dolor sit amet
+                                consectetur.</p>
+                            <div class="hero__info" data-anim="fade-up" data-anim-delay="0.25">
+                                <img src="./assets/images/hero01.svg" alt="Info">
+                                <img src="./assets/images/hero02.svg" alt="Info">
+                            </div>
+                        </div>
+
+                        <div class="hero__form" id="main-form" data-anim="fade-up" data-anim-delay="0.2">
+                            <form action="#" id="hero-quote-form">
+                                <h2 class="form-title">
+                                    Lorem ipsum dolor sit amet consectetur.
+                                </h2>
+
+                                <p class="form-text">
+                                    Lorem ipsum dolor sit amet consectetur.
+                                </p>
+
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <input class="form-input" type="text" name="your-name" id="hero-name"
+                                            placeholder="Name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <input class="form-input" type="tel" name="your-phone" id="hero-phone"
+                                            placeholder="Phone" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <input class="form-input" type="email" name="your-email" id="hero-email"
+                                        placeholder="Email" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <input class="form-input" type="text" name="your-location" id="hero-location"
+                                        placeholder="Location">
+                                </div>
+
+                                <div class="form-grid">
+                                    <div class="form-group">
+                                        <select class="form-input js-select" name="your-area" id="hero-area">
+                                            <option value="" disabled selected>Area</option>
+                                            <option value="Downtown">Downtown</option>
+                                            <option value="Uptown">Uptown</option>
+                                            <option value="Suburbs">Suburbs</option>
+                                            <option value="Metro Area">Metro Area</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <select class="form-input js-select" name="your-service" id="hero-service">
+                                            <option value="" disabled selected>Service</option>
+                                            <option value="Kitchens">Kitchens</option>
+                                            <option value="Bathrooms">Bathrooms</option>
+                                            <option value="Additions">Additions</option>
+                                            <option value="Commercial">Commercial</option>
+                                            <option value="Basement">Basement</option>
+                                            <option value="Exterior">Exterior</option>
+                                            <option value="Custom Homes">Custom Homes</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <textarea class="form-input" name="your-message" id="hero-message" rows="3"
+                                        placeholder="Message"></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn-gradient hero__form-submit">Get free
+                                    estimate</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="marquee" data-anim="fade-up">
+                <div class="marquee__content" data-marquee data-marquee-speed="60" data-marquee-space="16">
+                    <div class="marquee__item">
+                        <img src="./assets/images/google.png" alt="Google">
+                    </div>
+                    <div class="marquee__item">
+                        <img src="./assets/images/google.png" alt="Google">
+                    </div>
+                </div>
+            </div>
+
+            <!-- What's Included -->
+            <section class="section includes">
+                <div class="includes__container">
+                    <h2 class="includes__title title" data-anim="fade-up">What's Included</h2>
+
+                    <ul class="includes__list" data-anim-stagger="true">
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Cabinets"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service01.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem. Quis tristique nisi volutpat enim aliquam. Ut maecenas arcu augue aliquet id in non vel.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service01.jpg" alt="Cabinets" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Cabinets</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Countertops"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service02.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem. Quis tristique nisi volutpat enim aliquam.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service02.jpg" alt="Countertops" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Countertops</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Flooring"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service03.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service03.jpg" alt="Flooring" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Flooring</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Lighting"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service04.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service04.jpg" alt="Lighting" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Lighting</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Plumbing"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service05.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service05.jpg" alt="Plumbing" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Plumbing</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Electrical"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service06.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service06.jpg" alt="Electrical" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Electrical</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+
+                        <li class="includes__item">
+                            <article class="includes-card"
+                                data-includes-title="Painting"
+                                data-includes-lead="Lorem ipsum dolor sit amet consectetur."
+                                data-includes-image="./assets/images/service07.jpg"
+                                data-includes-text="Lorem ipsum dolor sit amet consectetur. Ultrices curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a diam nec rhoncus sed odio lorem.">
+                                <div class="includes-card__media">
+                                    <img src="./assets/images/service07.jpg" alt="Painting" width="320" height="220"
+                                        loading="lazy">
+                                </div>
+                                <h3 class="includes-card__title">Painting</h3>
+                                <p class="includes-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                    curabitur habitant rhoncus scelerisque.</p>
+                                <button class="includes-card__more" type="button" data-includes-open>
+                                    Read more
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                    </svg>
+                                </button>
+                            </article>
+                        </li>
+                    </ul>
+
+                    <div class="includes__actions" data-anim="fade-up">
+                        <a href="#main-form" class="btn btn-gradient">Get free estimate</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section projects">
+                <div class="projects__container">
+                    <h2 class="projects__title title" data-anim="fade-up">Featured Projects</h2>
+                    <div class="projects__slider" data-anim="fade-up" data-anim-delay="0.15">
+                        <div class="projects__wrapper swiper-wrapper">
+                            <div class="projects__slide swiper-slide">
+                                <div class="projects-card">
+                                    <div class="projects-card__media" data-ba-compare>
+                                        <div class="projects-card__img-after">
+                                            <img src="./assets/images/img1.jpg" alt="projects">
+                                        </div>
+                                        <div class="projects-card__img-before">
+                                            <img src="./assets/images/img2.jpg" alt="projects">
+                                        </div>
+
+                                        <button class="projects-card__img-handle" aria-label="Порівняти: перетягни або "
+                                            role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"
+                                            tabindex="0"><span></span></button>
+                                    </div>
+                                    <div class="projects-card__body">
+                                        <h3 class="projects-card__title">Lorem ipsum pharetra</h3>
+                                        <ul class="projects-card__list">
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon"><svg width="20" height="25"
+                                                        viewBox="0 0 20 25" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.625 5.25C8.75971 5.25 7.91385 5.50659 7.19438 5.98732C6.47492 6.46805 5.91416 7.15133 5.58303 7.95076C5.25189 8.75019 5.16525 9.62985 5.33406 10.4785C5.50287 11.3272 5.91955 12.1067 6.53141 12.7186C7.14326 13.3304 7.92281 13.7471 8.77148 13.9159C9.62015 14.0847 10.4998 13.9981 11.2992 13.667C12.0987 13.3358 12.7819 12.7751 13.2627 12.0556C13.7434 11.3362 14 10.4903 14 9.625C14 8.46468 13.5391 7.35188 12.7186 6.53141C11.8981 5.71094 10.7853 5.25 9.625 5.25ZM9.625 12.25C9.10582 12.25 8.59831 12.096 8.16663 11.8076C7.73495 11.5192 7.3985 11.1092 7.19982 10.6295C7.00114 10.1499 6.94915 9.62209 7.05044 9.11289C7.15172 8.60369 7.40173 8.13596 7.76884 7.76885C8.13596 7.40173 8.60369 7.15173 9.11289 7.05044C9.62209 6.94915 10.1499 7.00114 10.6295 7.19982C11.1092 7.3985 11.5192 7.73495 11.8076 8.16663C12.096 8.59831 12.25 9.10582 12.25 9.625C12.25 10.3212 11.9734 10.9889 11.4812 11.4812C10.9889 11.9734 10.3212 12.25 9.625 12.25ZM9.625 0C7.07318 0.00289486 4.6267 1.01788 2.82229 2.82229C1.01788 4.62671 0.00289486 7.07318 0 9.625C0 13.0594 1.58703 16.6994 4.59375 20.1523C5.94478 21.7126 7.46534 23.1177 9.12734 24.3414C9.27447 24.4445 9.44974 24.4998 9.62937 24.4998C9.809 24.4998 9.98428 24.4445 10.1314 24.3414C11.7903 23.1171 13.308 21.7122 14.6562 20.1523C17.6586 16.6994 19.25 13.0594 19.25 9.625C19.2471 7.07318 18.2321 4.62671 16.4277 2.82229C14.6233 1.01788 12.1768 0.00289486 9.625 0ZM9.625 22.5313C7.81703 21.1094 1.75 15.8867 1.75 9.625C1.75 7.53642 2.57968 5.53338 4.05653 4.05653C5.53338 2.57969 7.53642 1.75 9.625 1.75C11.7136 1.75 13.7166 2.57969 15.1935 4.05653C16.6703 5.53338 17.5 7.53642 17.5 9.625C17.5 15.8845 11.433 21.1094 9.625 22.5313Z"
+                                                            fill="#6E6E6E" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Локація</span>
+                                            </li>
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon"><svg width="24" height="24"
+                                                        viewBox="0 0 24 24" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M10.6167 19.8333H12.6583V18.375C13.6306 18.2 14.4667 17.8208 15.1667 17.2375C15.8667 16.6542 16.2167 15.7889 16.2167 14.6417C16.2167 13.825 15.9833 13.0764 15.5167 12.3958C15.05 11.7153 14.1167 11.1222 12.7167 10.6167C11.55 10.2278 10.7431 9.8875 10.2958 9.59583C9.84861 9.30417 9.625 8.90555 9.625 8.4C9.625 7.89444 9.80506 7.49583 10.1652 7.20417C10.5253 6.9125 11.0452 6.76667 11.725 6.76667C12.3472 6.76667 12.8333 6.91717 13.1833 7.21817C13.5333 7.51917 13.7861 7.89367 13.9417 8.34167L15.8083 7.58333C15.5944 6.90278 15.2009 6.30972 14.6277 5.80417C14.0544 5.29861 13.4174 5.01667 12.7167 4.95833V3.5H10.675V4.95833C9.70278 5.17222 8.94445 5.6 8.4 6.24167C7.85556 6.88333 7.58333 7.60278 7.58333 8.4C7.58333 9.31389 7.85089 10.0528 8.386 10.6167C8.92111 11.1806 9.76189 11.6667 10.9083 12.075C12.1333 12.5222 12.9842 12.9208 13.461 13.2708C13.9378 13.6208 14.1758 14.0778 14.175 14.6417C14.175 15.2833 13.9467 15.7551 13.4902 16.0568C13.0336 16.3586 12.4841 16.5091 11.8417 16.5083C11.1992 16.5076 10.6303 16.3084 10.1348 15.911C9.63939 15.5136 9.275 14.9154 9.04167 14.1167L7.11667 14.875C7.38889 15.8083 7.812 16.562 8.386 17.136C8.96 17.71 9.70356 18.1036 10.6167 18.3167V19.8333ZM11.6667 23.3333C10.0528 23.3333 8.53611 23.0269 7.11667 22.414C5.69722 21.8011 4.4625 20.9701 3.4125 19.9208C2.3625 18.8716 1.53145 17.6369 0.919335 16.2167C0.307224 14.7964 0.000779255 13.2798 1.47679e-06 11.6667C-0.000776301 10.0536 0.305668 8.53689 0.919335 7.11667C1.533 5.69644 2.36406 4.46172 3.4125 3.4125C4.46095 2.36328 5.69567 1.53222 7.11667 0.919333C8.53767 0.306445 10.0543 0 11.6667 0C13.279 0 14.7957 0.306445 16.2167 0.919333C17.6377 1.53222 18.8724 2.36328 19.9208 3.4125C20.9693 4.46172 21.8007 5.69644 22.4152 7.11667C23.0296 8.53689 23.3357 10.0536 23.3333 11.6667C23.331 13.2798 23.0246 14.7964 22.414 16.2167C21.8034 17.6369 20.9724 18.8716 19.9208 19.9208C18.8693 20.9701 17.6346 21.8015 16.2167 22.4152C14.7988 23.0288 13.2821 23.3349 11.6667 23.3333ZM11.6667 21C14.2722 21 16.4792 20.0958 18.2875 18.2875C20.0958 16.4792 21 14.2722 21 11.6667C21 9.06111 20.0958 6.85417 18.2875 5.04583C16.4792 3.2375 14.2722 2.33333 11.6667 2.33333C9.06111 2.33333 6.85417 3.2375 5.04583 5.04583C3.2375 6.85417 2.33333 9.06111 2.33333 11.6667C2.33333 14.2722 3.2375 16.4792 5.04583 18.2875C6.85417 20.0958 9.06111 21 11.6667 21Z"
+                                                            fill="#6E6E6E" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Коштовність</span>
+                                            </li>
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon"><svg width="26" height="26"
+                                                        viewBox="0 0 26 26" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M12.6667 25.3333C19.6623 25.3333 25.3333 19.6623 25.3333 12.6667C25.3333 5.67106 19.6623 0 12.6667 0C5.67106 0 0 5.67106 0 12.6667C0 19.6623 5.67106 25.3333 12.6667 25.3333Z"
+                                                            fill="#E4E4E4" />
+                                                        <path
+                                                            d="M12.6667 5.66675V13.1876C12.6667 13.4061 12.8441 13.5834 13.0626 13.5834L20.6667 13.5834"
+                                                            stroke="#6E6E6E" stroke-width="2" />
+                                                    </svg>
+
+                                                </span>
+                                                <span class="projects-card__item-text">Срок</span>
+                                            </li>
+                                        </ul>
+                                        <p class="projects-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                            curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a
+                                            diam nec rhoncus sed odio lorem.</p>
+                                        <a href="#" class="projects-card__btn btn btn-gradient">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="projects__slide swiper-slide">
+                                <div class="projects-card">
+                                    <div class="projects-card__media" data-ba-compare>
+                                        <div class="projects-card__img-after">
+                                            <img src="./assets/images/img1.jpg" alt="projects">
+                                        </div>
+                                        <div class="projects-card__img-before">
+                                            <img src="./assets/images/img2.jpg" alt="projects">
+                                        </div>
+
+                                        <button class="projects-card__img-handle" aria-label="Порівняти: перетягни або "
+                                            role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"
+                                            tabindex="0"><span></span></button>
+                                    </div>
+                                    <div class="projects-card__body">
+                                        <h3 class="projects-card__title">Lorem ipsum pharetra</h3>
+                                        <ul class="projects-card__list">
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon" aria-hidden="true">
+                                                    <svg width="20" height="25" viewBox="0 0 20 25" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.625 5.25C8.75971 5.25 7.91385 5.50659 7.19438 5.98732C6.47492 6.46805 5.91416 7.15133 5.58303 7.95076C5.25189 8.75019 5.16525 9.62985 5.33406 10.4785C5.50287 11.3272 5.91955 12.1067 6.53141 12.7186C7.14326 13.3304 7.92281 13.7471 8.77148 13.9159C9.62015 14.0847 10.4998 13.9981 11.2992 13.667C12.0987 13.3358 12.7819 12.7751 13.2627 12.0556C13.7434 11.3362 14 10.4903 14 9.625C14 8.46468 13.5391 7.35188 12.7186 6.53141C11.8981 5.71094 10.7853 5.25 9.625 5.25ZM9.625 12.25C9.10582 12.25 8.59831 12.096 8.16663 11.8076C7.73495 11.5192 7.3985 11.1092 7.19982 10.6295C7.00114 10.1499 6.94915 9.62209 7.05044 9.11289C7.15172 8.60369 7.40173 8.13596 7.76884 7.76885C8.13596 7.40173 8.60369 7.15173 9.11289 7.05044C9.62209 6.94915 10.1499 7.00114 10.6295 7.19982C11.1092 7.3985 11.5192 7.73495 11.8076 8.16663C12.096 8.59831 12.25 9.10582 12.25 9.625C12.25 10.3212 11.9734 10.9889 11.4812 11.4812C10.9889 11.9734 10.3212 12.25 9.625 12.25ZM9.625 0C7.07318 0.00289486 4.6267 1.01788 2.82229 2.82229C1.01788 4.62671 0.00289486 7.07318 0 9.625C0 13.0594 1.58703 16.6994 4.59375 20.1523C5.94478 21.7126 7.46534 23.1177 9.12734 24.3414C9.27447 24.4445 9.44974 24.4998 9.62937 24.4998C9.809 24.4998 9.98428 24.4445 10.1314 24.3414C11.7903 23.1171 13.308 21.7122 14.6562 20.1523C17.6586 16.6994 19.25 13.0594 19.25 9.625C19.2471 7.07318 18.2321 4.62671 16.4277 2.82229C14.6233 1.01788 12.1768 0.00289486 9.625 0ZM9.625 22.5313C7.81703 21.1094 1.75 15.8867 1.75 9.625C1.75 7.53642 2.57968 5.53338 4.05653 4.05653C5.53338 2.57969 7.53642 1.75 9.625 1.75C11.7136 1.75 13.7166 2.57969 15.1935 4.05653C16.6703 5.53338 17.5 7.53642 17.5 9.625C17.5 15.8845 11.433 21.1094 9.625 22.5313Z"
+                                                            fill="#6E6E6E" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Локація</span>
+                                            </li>
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon" aria-hidden="true">
+                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M10.6167 19.8333H12.6583V18.375C13.6306 18.2 14.4667 17.8208 15.1667 17.2375C15.8667 16.6542 16.2167 15.7889 16.2167 14.6417C16.2167 13.825 15.9833 13.0764 15.5167 12.3958C15.05 11.7153 14.1167 11.1222 12.7167 10.6167C11.55 10.2278 10.7431 9.8875 10.2958 9.59583C9.84861 9.30417 9.625 8.90555 9.625 8.4C9.625 7.89444 9.80506 7.49583 10.1652 7.20417C10.5253 6.9125 11.0452 6.76667 11.725 6.76667C12.3472 6.76667 12.8333 6.91717 13.1833 7.21817C13.5333 7.51917 13.7861 7.89367 13.9417 8.34167L15.8083 7.58333C15.5944 6.90278 15.2009 6.30972 14.6277 5.80417C14.0544 5.29861 13.4174 5.01667 12.7167 4.95833V3.5H10.675V4.95833C9.70278 5.17222 8.94445 5.6 8.4 6.24167C7.85556 6.88333 7.58333 7.60278 7.58333 8.4C7.58333 9.31389 7.85089 10.0528 8.386 10.6167C8.92111 11.1806 9.76189 11.6667 10.9083 12.075C12.1333 12.5222 12.9842 12.9208 13.461 13.2708C13.9378 13.6208 14.1758 14.0778 14.175 14.6417C14.175 15.2833 13.9467 15.7551 13.4902 16.0568C13.0336 16.3586 12.4841 16.5091 11.8417 16.5083C11.1992 16.5076 10.6303 16.3084 10.1348 15.911C9.63939 15.5136 9.275 14.9154 9.04167 14.1167L7.11667 14.875C7.38889 15.8083 7.812 16.562 8.386 17.136C8.96 17.71 9.70356 18.1036 10.6167 18.3167V19.8333ZM11.6667 23.3333C10.0528 23.3333 8.53611 23.0269 7.11667 22.414C5.69722 21.8011 4.4625 20.9701 3.4125 19.9208C2.3625 18.8716 1.53145 17.6369 0.919335 16.2167C0.307224 14.7964 0.000779255 13.2798 1.47679e-06 11.6667C-0.000776301 10.0536 0.305668 8.53689 0.919335 7.11667C1.533 5.69644 2.36406 4.46172 3.4125 3.4125C4.46095 2.36328 5.69567 1.53222 7.11667 0.919333C8.53767 0.306445 10.0543 0 11.6667 0C13.279 0 14.7957 0.306445 16.2167 0.919333C17.6377 1.53222 18.8724 2.36328 19.9208 3.4125C20.9693 4.46172 21.8007 5.69644 22.4152 7.11667C23.0296 8.53689 23.3357 10.0536 23.3333 11.6667C23.331 13.2798 23.0246 14.7964 22.414 16.2167C21.8034 17.6369 20.9724 18.8716 19.9208 19.9208C18.8693 20.9701 17.6346 21.8015 16.2167 22.4152C14.7988 23.0288 13.2821 23.3349 11.6667 23.3333ZM11.6667 21C14.2722 21 16.4792 20.0958 18.2875 18.2875C20.0958 16.4792 21 14.2722 21 11.6667C21 9.06111 20.0958 6.85417 18.2875 5.04583C16.4792 3.2375 14.2722 2.33333 11.6667 2.33333C9.06111 2.33333 6.85417 3.2375 5.04583 5.04583C3.2375 6.85417 2.33333 9.06111 2.33333 11.6667C2.33333 14.2722 3.2375 16.4792 5.04583 18.2875C6.85417 20.0958 9.06111 21 11.6667 21Z"
+                                                            fill="#6E6E6E" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Коштовність</span>
+                                            </li>
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon" aria-hidden="true">
+                                                    <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M12.6667 25.3333C19.6623 25.3333 25.3333 19.6623 25.3333 12.6667C25.3333 5.67106 19.6623 0 12.6667 0C5.67106 0 0 5.67106 0 12.6667C0 19.6623 5.67106 25.3333 12.6667 25.3333Z"
+                                                            fill="#E4E4E4" />
+                                                        <path
+                                                            d="M12.6667 5.66675V13.1876C12.6667 13.4061 12.8441 13.5834 13.0626 13.5834L20.6667 13.5834"
+                                                            stroke="#6E6E6E" stroke-width="2" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Срок</span>
+                                            </li>
+                                        </ul>
+                                        <p class="projects-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                            curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a
+                                            diam nec rhoncus sed odio lorem.</p>
+                                        <a href="#" class="projects-card__btn btn btn-gradient">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="projects__slide swiper-slide">
+                                <div class="projects-card">
+                                    <div class="projects-card__media" data-ba-compare>
+                                        <div class="projects-card__img-after">
+                                            <img src="./assets/images/img1.jpg" alt="projects">
+                                        </div>
+                                        <div class="projects-card__img-before">
+                                            <img src="./assets/images/img2.jpg" alt="projects">
+                                        </div>
+
+                                        <button class="projects-card__img-handle" aria-label="Порівняти: перетягни або "
+                                            role="slider" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50"
+                                            tabindex="0"><span></span></button>
+                                    </div>
+                                    <div class="projects-card__body">
+                                        <h3 class="projects-card__title">Lorem ipsum pharetra</h3>
+                                        <ul class="projects-card__list">
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon" aria-hidden="true">
+                                                    <svg width="20" height="25" viewBox="0 0 20 25" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M9.625 5.25C8.75971 5.25 7.91385 5.50659 7.19438 5.98732C6.47492 6.46805 5.91416 7.15133 5.58303 7.95076C5.25189 8.75019 5.16525 9.62985 5.33406 10.4785C5.50287 11.3272 5.91955 12.1067 6.53141 12.7186C7.14326 13.3304 7.92281 13.7471 8.77148 13.9159C9.62015 14.0847 10.4998 13.9981 11.2992 13.667C12.0987 13.3358 12.7819 12.7751 13.2627 12.0556C13.7434 11.3362 14 10.4903 14 9.625C14 8.46468 13.5391 7.35188 12.7186 6.53141C11.8981 5.71094 10.7853 5.25 9.625 5.25ZM9.625 12.25C9.10582 12.25 8.59831 12.096 8.16663 11.8076C7.73495 11.5192 7.3985 11.1092 7.19982 10.6295C7.00114 10.1499 6.94915 9.62209 7.05044 9.11289C7.15172 8.60369 7.40173 8.13596 7.76884 7.76885C8.13596 7.40173 8.60369 7.15173 9.11289 7.05044C9.62209 6.94915 10.1499 7.00114 10.6295 7.19982C11.1092 7.3985 11.5192 7.73495 11.8076 8.16663C12.096 8.59831 12.25 9.10582 12.25 9.625C12.25 10.3212 11.9734 10.9889 11.4812 11.4812C10.9889 11.9734 10.3212 12.25 9.625 12.25ZM9.625 0C7.07318 0.00289486 4.6267 1.01788 2.82229 2.82229C1.01788 4.62671 0.00289486 7.07318 0 9.625C0 13.0594 1.58703 16.6994 4.59375 20.1523C5.94478 21.7126 7.46534 23.1177 9.12734 24.3414C9.27447 24.4445 9.44974 24.4998 9.62937 24.4998C9.809 24.4998 9.98428 24.4445 10.1314 24.3414C11.7903 23.1171 13.308 21.7122 14.6562 20.1523C17.6586 16.6994 19.25 13.0594 19.25 9.625C19.2471 7.07318 18.2321 4.62671 16.4277 2.82229C14.6233 1.01788 12.1768 0.00289486 9.625 0ZM9.625 22.5313C7.81703 21.1094 1.75 15.8867 1.75 9.625C1.75 7.53642 2.57968 5.53338 4.05653 4.05653C5.53338 2.57969 7.53642 1.75 9.625 1.75C11.7136 1.75 13.7166 2.57969 15.1935 4.05653C16.6703 5.53338 17.5 7.53642 17.5 9.625C17.5 15.8845 11.433 21.1094 9.625 22.5313Z"
+                                                            fill="#6E6E6E" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Локація</span>
+                                            </li>
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon" aria-hidden="true">
+                                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M10.6167 19.8333H12.6583V18.375C13.6306 18.2 14.4667 17.8208 15.1667 17.2375C15.8667 16.6542 16.2167 15.7889 16.2167 14.6417C16.2167 13.825 15.9833 13.0764 15.5167 12.3958C15.05 11.7153 14.1167 11.1222 12.7167 10.6167C11.55 10.2278 10.7431 9.8875 10.2958 9.59583C9.84861 9.30417 9.625 8.90555 9.625 8.4C9.625 7.89444 9.80506 7.49583 10.1652 7.20417C10.5253 6.9125 11.0452 6.76667 11.725 6.76667C12.3472 6.76667 12.8333 6.91717 13.1833 7.21817C13.5333 7.51917 13.7861 7.89367 13.9417 8.34167L15.8083 7.58333C15.5944 6.90278 15.2009 6.30972 14.6277 5.80417C14.0544 5.29861 13.4174 5.01667 12.7167 4.95833V3.5H10.675V4.95833C9.70278 5.17222 8.94445 5.6 8.4 6.24167C7.85556 6.88333 7.58333 7.60278 7.58333 8.4C7.58333 9.31389 7.85089 10.0528 8.386 10.6167C8.92111 11.1806 9.76189 11.6667 10.9083 12.075C12.1333 12.5222 12.9842 12.9208 13.461 13.2708C13.9378 13.6208 14.1758 14.0778 14.175 14.6417C14.175 15.2833 13.9467 15.7551 13.4902 16.0568C13.0336 16.3586 12.4841 16.5091 11.8417 16.5083C11.1992 16.5076 10.6303 16.3084 10.1348 15.911C9.63939 15.5136 9.275 14.9154 9.04167 14.1167L7.11667 14.875C7.38889 15.8083 7.812 16.562 8.386 17.136C8.96 17.71 9.70356 18.1036 10.6167 18.3167V19.8333ZM11.6667 23.3333C10.0528 23.3333 8.53611 23.0269 7.11667 22.414C5.69722 21.8011 4.4625 20.9701 3.4125 19.9208C2.3625 18.8716 1.53145 17.6369 0.919335 16.2167C0.307224 14.7964 0.000779255 13.2798 1.47679e-06 11.6667C-0.000776301 10.0536 0.305668 8.53689 0.919335 7.11667C1.533 5.69644 2.36406 4.46172 3.4125 3.4125C4.46095 2.36328 5.69567 1.53222 7.11667 0.919333C8.53767 0.306445 10.0543 0 11.6667 0C13.279 0 14.7957 0.306445 16.2167 0.919333C17.6377 1.53222 18.8724 2.36328 19.9208 3.4125C20.9693 4.46172 21.8007 5.69644 22.4152 7.11667C23.0296 8.53689 23.3357 10.0536 23.3333 11.6667C23.331 13.2798 23.0246 14.7964 22.414 16.2167C21.8034 17.6369 20.9724 18.8716 19.9208 19.9208C18.8693 20.9701 17.6346 21.8015 16.2167 22.4152C14.7988 23.0288 13.2821 23.3349 11.6667 23.3333ZM11.6667 21C14.2722 21 16.4792 20.0958 18.2875 18.2875C20.0958 16.4792 21 14.2722 21 11.6667C21 9.06111 20.0958 6.85417 18.2875 5.04583C16.4792 3.2375 14.2722 2.33333 11.6667 2.33333C9.06111 2.33333 6.85417 3.2375 5.04583 5.04583C3.2375 6.85417 2.33333 9.06111 2.33333 11.6667C2.33333 14.2722 3.2375 16.4792 5.04583 18.2875C6.85417 20.0958 9.06111 21 11.6667 21Z"
+                                                            fill="#6E6E6E" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Коштовність</span>
+                                            </li>
+                                            <li class="projects-card__item">
+                                                <span class="projects-card__item-icon" aria-hidden="true">
+                                                    <svg width="26" height="26" viewBox="0 0 26 26" fill="none"
+                                                        xmlns="http://www.w3.org/2000/svg">
+                                                        <path
+                                                            d="M12.6667 25.3333C19.6623 25.3333 25.3333 19.6623 25.3333 12.6667C25.3333 5.67106 19.6623 0 12.6667 0C5.67106 0 0 5.67106 0 12.6667C0 19.6623 5.67106 25.3333 12.6667 25.3333Z"
+                                                            fill="#E4E4E4" />
+                                                        <path
+                                                            d="M12.6667 5.66675V13.1876C12.6667 13.4061 12.8441 13.5834 13.0626 13.5834L20.6667 13.5834"
+                                                            stroke="#6E6E6E" stroke-width="2" />
+                                                    </svg>
+                                                </span>
+                                                <span class="projects-card__item-text">Срок</span>
+                                            </li>
+                                        </ul>
+                                        <p class="projects-card__text">Lorem ipsum dolor sit amet consectetur. Ultrices
+                                            curabitur habitant rhoncus scelerisque convallis tempor. Adipiscing leo a
+                                            diam nec rhoncus sed odio lorem.</p>
+                                        <a href="#" class="projects-card__btn btn btn-gradient">View Project</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="projects__bottom">
+                            <div class="projects__pagination swiper-pagination"></div>
+                            <div class="projects__nav">
+                                <button class="projects__prev btn btn-gradient" type="button"
+                                    aria-label="Previous project">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M15 19L8 12L15 5" stroke="white" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                </button>
+                                <button class="projects__next btn btn-gradient" type="button" aria-label="Next project">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <path d="M9 19L16 12L9 5" stroke="white" stroke-width="2" stroke-linecap="round"
+                                            stroke-linejoin="round" />
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="projects__footer" data-anim="fade-up">
+                        <a href="#" class="btn btn-gradient">View All Projects</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section why">
+                <div class="why__container">
+                    <h2 class="why__title title" data-anim="fade-up">Why Choose Dzala</h2>
+
+                    <div class="why__grid">
+                        <div class="why__card why__card--licensed" data-anim="fade-up" data-anim-delay="0.1">
+                            <div class="why__card-icon">
+                                <img src="./assets/images/icons/01.svg" alt="" width="52" height="52" loading="lazy">
+                            </div>
+                            <h3 class="why__card-title">Licensed &amp; Insured</h3>
+                            <p class="why__card-text">Your home is protected by fully licensed and insured
+                                remodeling professionals</p>
+                        </div>
+
+                        <div class="why__card why__card--quality" data-anim="fade-up" data-anim-delay="0.2">
+                            <div class="why__card-icon">
+                                <img src="./assets/images/icons/03.svg" alt="" width="52" height="52" loading="lazy">
+                            </div>
+                            <h3 class="why__card-title">Quality Craftsmanship</h3>
+                            <p class="why__card-text">We deliver exceptional attention to detail and long-lasting
+                                results</p>
+                        </div>
+
+                        <div class="why__media" data-anim="fade-up" data-anim-delay="0.15">
+                            <img src="./assets/images/choose.jpg" alt="Dzala remodeling project in progress" loading="lazy">
+                        </div>
+
+                        <div class="why__card why__card--ontime why__card--wide" data-anim="fade-up"
+                            data-anim-delay="0.25">
+                            <div class="why__card-icon">
+                                <img src="./assets/images/icons/04.svg" alt="" width="44" height="44" loading="lazy">
+                            </div>
+                            <div class="why__card-body">
+                                <h3 class="why__card-title">On-Time Completion</h3>
+                                <p class="why__card-text">Projects are completed on schedule without compromising
+                                    quality</p>
+                            </div>
+                        </div>
+
+                        <div class="why__card why__card--communication" data-anim="fade-up" data-anim-delay="0.1">
+                            <div class="why__card-icon">
+                                <img src="./assets/images/icons/02.svg" alt="" width="52" height="52" loading="lazy">
+                            </div>
+                            <h3 class="why__card-title">Clear Communication</h3>
+                            <p class="why__card-text">You'll receive regular updates and transparent communication
+                                from start to finish</p>
+                        </div>
+
+                        <div class="why__card why__card--pricing" data-anim="fade-up" data-anim-delay="0.2">
+                            <div class="why__card-icon">
+                                <img src="./assets/images/icons/05.svg" alt="" width="52" height="52" loading="lazy">
+                            </div>
+                            <h3 class="why__card-title">Transparent Pricing</h3>
+                            <p class="why__card-text">No hidden fees — just honest estimates and fair pricing</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section reviews">
+                <div class="reviews__container">
+                    <div class="reviews__slider-wrap" data-anim="fade-up" data-anim-delay="0.2">
+
+                        <div class="reviews__slider swiper">
+                            <div class="reviews__wrapper swiper-wrapper">
+                                <div class="reviews__slide swiper-slide">
+                                    <article class="review-card">
+                                        <div class="review-card__media review-card__media--gallery">
+                                            <div class="review-card__gallery">
+                                                <img class="review-card__gallery-main" src="./assets/images/img2.jpg" alt="" />
+                                                <div class="review-card__gallery-side">
+                                                    <img src="./assets/images/service06.jpg" alt="" />
+                                                    <img src="./assets/images/img1.jpg" alt="" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="review-card__body">
+                                            <div class="review-card__head">
+                                                <div class="review-card__user">
+                                                    <span class="review-card__avatar" aria-hidden="true">
+                                                        <img src="./assets/images/img1.jpg" alt="Mira A." />
+                                                    </span>
+                                                    <div class="review-card__name">Mira A.</div>
+
+                                                    <div class="review-card__meta">
+                                                        <time class="review-card__date"
+                                                            datetime="2006-08-02">02/08/2006</time>
+
+                                                        <div class="review-card__stars" aria-label="4 out of 5 stars">
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon icon-disabled">
+                                                                <use href="./assets/images/sprite.svg#icon-star-disabled"></use>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <p class="review-card__text">Lorem ipsum dolor sit amet consectetur. Id diam
+                                                commodo dui enim pharetra ipsum cursus malesuada. Vitae molestie dictum
+                                                interdum vestibulum accumsan ultricies at ligula purus. At imperdiet
+                                                commodo egestas interdum sed elementum eget aliquet arcu. Odio mollis ut
+                                                lacus amet laoreet faucibus in. Tortor iaculis nunc id nunc amet.</p>
+                                            <button type="button" class="review-card__more" data-review-trigger
+                                                data-review-media="gallery"
+                                                data-review-images="img2.jpg|service06.jpg|img1.jpg"
+                                                data-review-name="Mira A." data-review-date="02/08/2006"
+                                                data-review-rating="4"
+                                                data-review-text="Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla.">
+                                                Read more
+                                                <svg class="icon" aria-hidden="true">
+                                                    <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="reviews__slide swiper-slide">
+                                    <article class="review-card">
+                                        <div class="review-card__media review-card__media--video" role="button"
+                                            tabindex="0" aria-label="Play video review">
+                                            <div class="review-card__media-inner">
+                                                <img src="./assets/images/choose.jpg" alt="" width="392" height="198"
+                                                    loading="lazy" />
+                                                <span class="review-card__play" aria-hidden="true"></span>
+                                            </div>
+                                        </div>
+                                        <div class="review-card__body">
+                                            <div class="review-card__head">
+                                                <div class="review-card__user">
+                                                    <span class="review-card__avatar" aria-hidden="true"></span>
+                                                    <div class="review-card__name">Mira A.</div>
+
+                                                    <div class="review-card__meta">
+                                                        <time class="review-card__date"
+                                                            datetime="2006-08-02">02/08/2006</time>
+
+                                                        <div class="review-card__stars" aria-label="4 out of 5 stars">
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon icon-disabled">
+                                                                <use href="./assets/images/sprite.svg#icon-star-disabled"></use>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <p class="review-card__text">Lorem ipsum dolor sit amet consectetur. Duis et
+                                                purus vel accumsan posuere orci nulla.</p>
+                                            <button type="button" class="review-card__more" data-review-trigger
+                                                data-review-media="video" data-review-images="choose.jpg"
+                                                data-review-video="video.mp4" data-review-name="Mira A."
+                                                data-review-date="02/08/2006" data-review-rating="4"
+                                                data-review-text="Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla.">
+                                                Read more
+                                                <svg class="icon" aria-hidden="true">
+                                                    <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="reviews__slide swiper-slide">
+                                    <article class="review-card">
+                                        <div class="review-card__media review-card__media--double">
+                                            <img src="./assets/images/service05.jpg" alt="" />
+                                            <img src="./assets/images/service03.jpg" alt="" />
+                                        </div>
+                                        <div class="review-card__body">
+                                            <div class="review-card__head">
+                                                <div class="review-card__user">
+                                                    <span class="review-card__avatar" aria-hidden="true"></span>
+                                                    <div class="review-card__name">Mira A.</div>
+
+                                                    <div class="review-card__meta">
+                                                        <time class="review-card__date"
+                                                            datetime="2006-08-02">02/08/2006</time>
+
+                                                        <div class="review-card__stars" aria-label="4 out of 5 stars">
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon icon-disabled">
+                                                                <use href="./assets/images/sprite.svg#icon-star-disabled"></use>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <p class="review-card__text">Lorem ipsum dolor sit amet consectetur. Duis et
+                                                purus vel accumsan posuere orci nulla.</p>
+                                            <button type="button" class="review-card__more" data-review-trigger
+                                                data-review-media="double"
+                                                data-review-images="service05.jpg|service03.jpg"
+                                                data-review-name="Mira A." data-review-date="02/08/2006"
+                                                data-review-rating="4"
+                                                data-review-text="Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla.">
+                                                Read more
+                                                <svg class="icon" aria-hidden="true">
+                                                    <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="reviews__slide swiper-slide">
+                                    <article class="review-card review-card--text">
+                                        <div class="review-card__body">
+                                            <div class="review-card__head">
+                                                <div class="review-card__user">
+                                                    <span class="review-card__avatar" aria-hidden="true"></span>
+                                                    <div class="review-card__name">Mira A.</div>
+
+                                                    <div class="review-card__meta">
+                                                        <time class="review-card__date"
+                                                            datetime="2006-08-02">02/08/2006</time>
+
+                                                        <div class="review-card__stars" aria-label="4 out of 5 stars">
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon icon-disabled">
+                                                                <use href="./assets/images/sprite.svg#icon-star-disabled"></use>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+
+                                                </div>
+                                            </div>
+                                            <p class="review-card__text">Lorem ipsum dolor sit amet consectetur. Duis et
+                                                purus vel accumsan posuere orci nulla. Vitae molestie dictum accumsan
+                                                ultricies nunc nisl morbi vulputate. At imperdiet commodo egestas ac
+                                                iaculis purus. At imperdiet commodo egestas ac iaculis purus. Odio
+                                                mollis
+                                                dui.</p>
+                                            <button type="button" class="review-card__more" data-review-trigger
+                                                data-review-media="none" data-review-name="Mira A."
+                                                data-review-date="02/08/2006" data-review-rating="4"
+                                                data-review-text="Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla.">
+                                                Read more
+                                                <svg class="icon" aria-hidden="true">
+                                                    <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </article>
+                                </div>
+
+                                <div class="reviews__slide swiper-slide">
+                                    <article class="review-card">
+                                        <div class="review-card__media review-card__media--single">
+                                            <img src="./assets/images/service07.jpg" alt="" />
+                                        </div>
+                                        <div class="review-card__body">
+                                            <div class="review-card__head">
+                                                <div class="review-card__user">
+                                                    <span class="review-card__avatar" aria-hidden="true">
+                                                        <img src="./assets/images/img1.jpg" alt="" />
+                                                    </span>
+                                                    <div class="review-card__name">Mira A.</div>
+                                                    <div class="review-card__meta">
+                                                        <time class="review-card__date"
+                                                            datetime="2006-08-02">02/08/2006</time>
+
+                                                        <div class="review-card__stars" aria-label="4 out of 5 stars">
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon">
+                                                                <use href="./assets/images/sprite.svg#icon-star"></use>
+                                                            </svg>
+                                                            <svg class="icon icon-disabled">
+                                                                <use href="./assets/images/sprite.svg#icon-star-disabled"></use>
+                                                            </svg>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <p class="review-card__text">Lorem ipsum dolor sit amet consectetur. Duis et
+                                                purus vel accumsan posuere orci nulla.</p>
+                                            <button type="button" class="review-card__more" data-review-trigger
+                                                data-review-media="single" data-review-images="service07.jpg"
+                                                data-review-name="Mira A." data-review-date="02/08/2006"
+                                                data-review-rating="4"
+                                                data-review-text="Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla. Lorem ipsum dolor sit amet consectetur. Duis et purus vel accumsan posuere orci nulla.">
+                                                Read more
+                                                <svg class="icon" aria-hidden="true">
+                                                    <use href="./assets/images/sprite.svg#icon-arrow-next"></use>
+                                                </svg>
+                                            </button>
+                                        </div>
+                                    </article>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reviews__pagination swiper-pagination"></div>
+                </div>
+            </section>
+
+            <section class="different">
+                <div class="different__container">
+                    <div class="different__content" data-anim="fade-up">
+                        <h2 class="different__title title">Lorem ipsum dolor sit amet consectetur.</h2>
+                        <p class="different__text">Lorem ipsum dolor sit amet consectetur. Quis tristique nisi volutpat
+                            enim aliquam. Ut maecenas arcu augue aliquet id in non vel.</p>
+                        <button class="different__btn btn btn-gradient" data-popup-target="#contact-us">Get a Free
+                            Quote</button>
+                    </div>
+
+                    <div class="different__decors" aria-hidden="true">
+                        <div class="different__decor different__decor--1" data-parallax-x="-1" data-parallax-y="0.85"
+                            data-parallax-x-range="36" data-parallax-y-range="52" data-parallax-lag="1.35">
+                            <img src="./assets/images/decor/01.png" alt="" width="180" height="180" loading="lazy">
+                        </div>
+                        <div class="different__decor different__decor--2" data-parallax-x="1" data-parallax-y="-0.75"
+                            data-parallax-x-range="44" data-parallax-y-range="40" data-parallax-lag="1.1">
+                            <img src="./assets/images/decor/02.png" alt="" width="200" height="200" loading="lazy">
+                        </div>
+                        <div class="different__decor different__decor--3" data-parallax-x="-0.7" data-parallax-y="-1"
+                            data-parallax-x-range="28" data-parallax-y-range="56" data-parallax-lag="1.55">
+                            <img src="./assets/images/decor/03.png" alt="" width="140" height="140" loading="lazy">
+                        </div>
+                        <div class="different__decor different__decor--4" data-parallax-x="0.55" data-parallax-y="1"
+                            data-parallax-x-range="32" data-parallax-y-range="48" data-parallax-lag="1.25">
+                            <img src="./assets/images/decor/04.png" alt="" width="130" height="130" loading="lazy">
+                        </div>
+                        <div class="different__decor different__decor--5" data-parallax-x="1" data-parallax-y="0.7"
+                            data-parallax-x-range="40" data-parallax-y-range="46" data-parallax-lag="1.45">
+                            <img src="./assets/images/decor/05.png" alt="" width="160" height="160" loading="lazy">
+                        </div>
+                        <div class="different__decor different__decor--6" data-parallax-x="-0.9" data-parallax-y="-0.55"
+                            data-parallax-x-range="38" data-parallax-y-range="42" data-parallax-lag="1.2">
+                            <img src="./assets/images/decor/06.png" alt="" width="120" height="120" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section faq">
+                <div class="faq__container">
+                    <h2 class="faq__title title" data-anim="fade-up" data-anim-delay="0.1">FAQ</h2>
+                    <div class="faq__label title-label" data-anim="fade-up">Lorem ipsum dolor sit amet consectetur.
+                    </div>
+
+
+                    <ul class="faq__list" data-anim-stagger="true">
+                        <li class="faq__item js-faq-wrap">
+
+                            <button class="faq__item-trigger js-faq-trigger" type="button">
+                                Lorem ipsum dolor sit amet consectetur.
+                                <svg class="icon">
+                                    <use href="./assets/images/sprite.svg#icon-arrow-down"></use>
+                                </svg>
+                            </button>
+
+                            <div class="faq__item-content js-faq-body">
+                                <div class="faq__item-text">
+                                    Lorem ipsum dolor sit amet consectetur. Mattis varius quisque elementum consectetur
+                                    placerat cum. Nisl at fusce scelerisque ac sagittis ultrices cursus interdum.
+                                    Aliquet nulla habitasse sit quis. Facilisi scelerisque sed donec vel feugiat eu
+                                    fames sapien ultrices.
+                                </div>
+                            </div>
+                        </li>
+                        <li class="faq__item js-faq-wrap">
+
+                            <button class="faq__item-trigger js-faq-trigger" type="button">
+                                Lorem ipsum dolor sit amet consectetur.
+                                <svg class="icon">
+                                    <use href="./assets/images/sprite.svg#icon-arrow-down"></use>
+                                </svg>
+                            </button>
+
+                            <div class="faq__item-content js-faq-body">
+                                <div class="faq__item-text">
+                                    Lorem ipsum dolor sit amet consectetur. Mattis varius quisque elementum consectetur
+                                    placerat cum. Nisl at fusce scelerisque ac sagittis ultrices cursus interdum.
+                                    Aliquet nulla habitasse sit quis. Facilisi scelerisque sed donec vel feugiat eu
+                                    fames sapien ultrices.
+                                </div>
+                            </div>
+                        </li>
+                        <li class="faq__item js-faq-wrap">
+
+                            <button class="faq__item-trigger js-faq-trigger" type="button">
+                                Lorem ipsum dolor sit amet consectetur.
+                                <svg class="icon">
+                                    <use href="./assets/images/sprite.svg#icon-arrow-down"></use>
+                                </svg>
+                            </button>
+
+                            <div class="faq__item-content js-faq-body">
+                                <div class="faq__item-text">
+                                    Lorem ipsum dolor sit amet consectetur. Mattis varius quisque elementum consectetur
+                                    placerat cum. Nisl at fusce scelerisque ac sagittis ultrices cursus interdum.
+                                    Aliquet nulla habitasse sit quis. Facilisi scelerisque sed donec vel feugiat eu
+                                    fames sapien ultrices.
+                                </div>
+                            </div>
+                        </li>
+
+                    </ul>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="footer__container">
+                <div class="footer__row">
+                    <div class="footer__col footer__col--brand">
+                        <a href="/" class="footer__logo">
+                            <img src="./assets/images/logo-footer.png" alt="Dzala" />
+                        </a>
+                    </div>
+        
+                    <div class="footer__col footer__col--info">
+                        <div class="footer__info-row">
+                            <h3 class="footer__label">Services</h3>
+                            <ul class="footer__tags">
+                                <li><a href="#">Kitchens</a></li>
+                                <li><a href="#">Bathrooms</a></li>
+                                <li><a href="#">Additions</a></li>
+                                <li><a href="#">Commercial</a></li>
+                                <li><a href="#">Basement</a></li>
+                                <li><a href="#">Exterior</a></li>
+                                <li><a href="#">Custom Homes</a></li>
+                            </ul>
+                        </div>
+        
+                        <div class="footer__info-row">
+                            <h3 class="footer__label">Location</h3>
+                            <ul class="footer__tags">
+                                <li>Downtown</li>
+                                <li>Uptown</li>
+                                <li>Suburbs</li>
+                                <li>Metro Area</li>
+                            </ul>
+                        </div>
+                    </div>
+        
+                    <div class="footer__col footer__col--social">
+                        <h3 class="footer__title">Social Media</h3>
+                        <div class="footer__social social">
+                            <ul class="social__list">
+                                <li class="social__item">
+                                    <a href="#" class="social__link social__link--instagram" aria-label="Instagram"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <svg viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M10.15 0H24.85C30.45 0 35 4.55 35 10.15V24.85C35 27.5419 33.9306 30.1236 32.0271 32.0271C30.1236 33.9306 27.5419 35 24.85 35H10.15C4.55 35 0 30.45 0 24.85V10.15C0 7.45805 1.06937 4.87636 2.97287 2.97287C4.87636 1.06937 7.45805 0 10.15 0ZM9.8 3.5C8.12914 3.5 6.52671 4.16375 5.34523 5.34523C4.16375 6.52671 3.5 8.12914 3.5 9.8V25.2C3.5 28.6825 6.3175 31.5 9.8 31.5H25.2C26.8709 31.5 28.4733 30.8363 29.6548 29.6548C30.8363 28.4733 31.5 26.8709 31.5 25.2V9.8C31.5 6.3175 28.6825 3.5 25.2 3.5H9.8ZM26.6875 6.125C27.2677 6.125 27.8241 6.35547 28.2343 6.7657C28.6445 7.17594 28.875 7.73234 28.875 8.3125C28.875 8.89266 28.6445 9.44906 28.2343 9.8593C27.8241 10.2695 27.2677 10.5 26.6875 10.5C26.1073 10.5 25.5509 10.2695 25.1407 9.8593C24.7305 9.44906 24.5 8.89266 24.5 8.3125C24.5 7.73234 24.7305 7.17594 25.1407 6.7657C25.5509 6.35547 26.1073 6.125 26.6875 6.125ZM17.5 8.75C19.8206 8.75 22.0462 9.67187 23.6872 11.3128C25.3281 12.9538 26.25 15.1794 26.25 17.5C26.25 19.8206 25.3281 22.0462 23.6872 23.6872C22.0462 25.3281 19.8206 26.25 17.5 26.25C15.1794 26.25 12.9538 25.3281 11.3128 23.6872C9.67187 22.0462 8.75 19.8206 8.75 17.5C8.75 15.1794 9.67187 12.9538 11.3128 11.3128C12.9538 9.67187 15.1794 8.75 17.5 8.75ZM17.5 12.25C16.1076 12.25 14.7723 12.8031 13.7877 13.7877C12.8031 14.7723 12.25 16.1076 12.25 17.5C12.25 18.8924 12.8031 20.2277 13.7877 21.2123C14.7723 22.1969 16.1076 22.75 17.5 22.75C18.8924 22.75 20.2277 22.1969 21.2123 21.2123C22.1969 20.2277 22.75 18.8924 22.75 17.5C22.75 16.1076 22.1969 14.7723 21.2123 13.7877C20.2277 12.8031 18.8924 12.25 17.5 12.25Z"
+                                                fill="currentColor" />
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li class="social__item">
+                                    <a href="#" class="social__link social__link--facebook" aria-label="Facebook"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <svg viewBox="0 0 35 35" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M35 17.5C35 7.84 27.16 0 17.5 0C7.84 0 0 7.84 0 17.5C0 25.97 6.02 33.0225 14 34.65V22.75H10.5V17.5H14V13.125C14 9.7475 16.7475 7 20.125 7H24.5V12.25H21C20.0375 12.25 19.25 13.0375 19.25 14V17.5H24.5V22.75H19.25V34.9125C28.0875 34.0375 35 26.5825 35 17.5Z"
+                                                fill="currentColor" />
+                                        </svg>
+                                    </a>
+                                </li>
+                                <li class="social__item">
+                                    <a href="#" class="social__link social__link--linkedin" aria-label="LinkedIn"
+                                        target="_blank" rel="noopener noreferrer">
+                                        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M28 0C28.9283 0 29.8185 0.368749 30.4749 1.02513C31.1313 1.6815 31.5 2.57174 31.5 3.5V28C31.5 28.9283 31.1313 29.8185 30.4749 30.4749C29.8185 31.1313 28.9283 31.5 28 31.5H3.5C2.57174 31.5 1.6815 31.1313 1.02513 30.4749C0.368749 29.8185 0 28.9283 0 28V3.5C0 2.57174 0.368749 1.6815 1.02513 1.02513C1.6815 0.368749 2.57174 0 3.5 0H28ZM27.125 27.125V17.85C27.125 16.3369 26.5239 14.8859 25.454 13.816C24.3841 12.7461 22.9331 12.145 21.42 12.145C19.9325 12.145 18.2 13.055 17.36 14.42V12.4775H12.4775V27.125H17.36V18.4975C17.36 17.15 18.445 16.0475 19.7925 16.0475C20.4423 16.0475 21.0654 16.3056 21.5249 16.7651C21.9844 17.2246 22.2425 17.8477 22.2425 18.4975V27.125H27.125ZM6.79 9.73C7.56974 9.73 8.31754 9.42025 8.86889 8.86889C9.42025 8.31754 9.73 7.56974 9.73 6.79C9.73 5.1625 8.4175 3.8325 6.79 3.8325C6.00562 3.8325 5.25337 4.14409 4.69873 4.69873C4.14409 5.25337 3.8325 6.00562 3.8325 6.79C3.8325 8.4175 5.1625 9.73 6.79 9.73ZM9.2225 27.125V12.4775H4.375V27.125H9.2225Z"
+                                                fill="currentColor" />
+                                        </svg>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+        
+                        <ul class="footer__contacts">
+                            <li>
+                                <a href="tel:+10000000000" class="footer__contact">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-phone"></use>
+                                    </svg>
+                                    <span>Lorem ipsum donec</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="mailto:info@dzala.com" class="footer__contact">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-email"></use>
+                                    </svg>
+                                    <span>Lorem ipsum cursus</span>
+                                </a>
+                            </li>
+                            <li>
+                                <div class="footer__contact">
+                                    <svg class="icon" aria-hidden="true">
+                                        <use href="./assets/images/sprite.svg#icon-location"></use>
+                                    </svg>
+                                    <span>Lorem ipsum eu</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+        
+                <div class="footer__bottom">
+                    <p class="footer__copy">© <span data-year></span> Dzala General Contractor. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>    </div>
+    <div id="contact-us" class="popup" aria-hidden="true">
+        <div class="popup__wrapper">
+            <div class="popup__content">
+                <div class="popup__body">
+                    <button class="popup__close" data-close-popup aria-label="Закрити" type="button"></button>
+                    <form action="#" id="quote-form-popup">
+                        <h2 class="form-title">
+                            Lorem ipsum dolor sit amet consectetur.
+                        </h2>
+                    
+                        <p class="form-text">
+                            Lorem ipsum dolor sit amet consectetur.
+                        </p>
+                    
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <input class="form-input" type="text" name="your-name" id="popup-name" placeholder="Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input class="form-input" type="tel" name="your-phone" id="popupphone" placeholder="Phone" required>
+                            </div>
+                        </div>
+                    
+                        <div class="form-group">
+                            <input class="form-input" type="email" name="your-email" id="popup-email" placeholder="Email" required>
+                        </div>
+                    
+                        <div class="form-group">
+                            <input class="form-input" type="text" name="your-location" id="popup-location" placeholder="Location">
+                        </div>
+                    
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <select class="form-input js-select" name="your-area" id="popup-area">
+                                    <option value="" disabled selected>Area</option>
+                                    <option value="Downtown">Downtown</option>
+                                    <option value="Uptown">Uptown</option>
+                                    <option value="Suburbs">Suburbs</option>
+                                    <option value="Metro Area">Metro Area</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <select class="form-input js-select" name="your-service" id="popup-service">
+                                    <option value="" disabled selected>Service</option>
+                                    <option value="Kitchens">Kitchens</option>
+                                    <option value="Bathrooms">Bathrooms</option>
+                                    <option value="Additions">Additions</option>
+                                    <option value="Commercial">Commercial</option>
+                                    <option value="Basement">Basement</option>
+                                    <option value="Exterior">Exterior</option>
+                                    <option value="Custom Homes">Custom Homes</option>
+                                </select>
+                            </div>
+                        </div>
+                    
+                        <div class="form-group">
+                            <textarea class="form-input" name="your-message" id="popup-message" rows="3"
+                                placeholder="Message"></textarea>
+                        </div>
+                    
+                        <button type="submit" class="btn btn-gradient">Get free estimate</button>
+                    </form>            </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="popup-success" class="popup" aria-hidden="true">
+        <div class="popup__wrapper">
+    
+            <div class="popup__content">
+                <button class="popup__close close-popup" data-close-popup aria-label="Close" type="button"></button>
+    
+                <div class="popup__body">
+                    <h2 class="popup__title">
+                        Дякуємо!
+                    </h2>
+                    <div class="popup__text">
+                        <p>Ми звʼяжемось з вами протягом 24 годин</p>
+                    </div>
+                    <button class="btn" type="button" data-close-popup>Ок
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="includes-popup" class="popup popup--includes" aria-hidden="true">
+        <div class="popup__wrapper">
+            <div class="popup__content">
+                <button class="popup__close" data-close-popup aria-label="Close" type="button"></button>
+                <div class="includes-popup">
+                    <div class="includes-popup__media">
+                        <img src="" alt="" data-includes-popup-image width="520" height="520">
+                    </div>
+                    <div class="includes-popup__body">
+                        <h3 class="includes-popup__title" data-includes-popup-title></h3>
+                        <p class="includes-popup__lead" data-includes-popup-lead></p>
+                        <div class="includes-popup__text" data-includes-popup-text></div>
+                        <a href="tel:+10000000000" class="includes-popup__btn btn btn-light">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div id="review-popup" class="popup popup--review" aria-hidden="true">
+        <div class="popup__wrapper">
+            <div class="popup__content">
+                <button class="popup__close" data-close-popup aria-label="Close" type="button"></button>
+                <div class="review-popup">
+                    <div class="review-popup__layout" data-review-popup-layout>
+                        <div class="review-popup__media" data-review-popup-media></div>
+                        <div class="review-popup__body">
+                            <div class="review-popup__head">
+                                <div class="review-popup__user">
+                                    <span class="review-popup__avatar" aria-hidden="true"></span>
+                                    <div class="review-popup__meta">
+                                        <div class="review-popup__name" data-review-popup-name></div>
+                                        <div class="review-popup__stars" data-review-popup-stars></div>
+                                    </div>
+                                </div>
+                                <time class="review-popup__date" data-review-popup-date datetime=""></time>
+                            </div>
+                            <div class="review-popup__text" data-review-popup-text></div>
+                            <div class="review-popup__logo">
+                                <img src="./assets/images/logo-footer.png" alt="Dzala" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
